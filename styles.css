@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  /* border: 1px solid red; */
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green500: hsl(163, 72%, 41%);
+  --red500: hsl(356, 69%, 56%);
+  --blue600FB: hsl(208, 92%, 53%);
+  --blue500Twitter: hsl(203, 89%, 53%);
+  --LinearGradient: linear-gradient(
+    to right,
+    hsl(37, 97%, 70%),
+    hsl(5, 77%, 71%),
+    hsl(329, 70%, 58%)
+  );
+  --red700Youtube: hsl(348, 97%, 39%);
+  --darktheme: linear-gradient(
+    to right,
+    hsl(210, 79%, 56%),
+    hsl(146, 68%, 55%)
+  );
+  --lighttheme: hsl(230, 22%, 74%);
+  --darkthemeGray950BG: hsl(230, 17%, 14%);
+  --darkthemeGray900TopBGPattern: hsl(232, 19%, 15%);
+  --darkthemeNavy950CardBG: hsl(228, 28%, 20%);
+  --darkthemeGray400Text: hsl(230, 22%, 74%);
+  --darkthemeWhiteText: hsl(0, 100%, 100%);
+  --lightthemeWhiteBG: hsl(0, 100%, 100%);
+  --lightthemeBlue50TopBGPattern: hsl(225, 100%, 98%);
+  --lightthemeNavy50CardBG: hsl(227, 47%, 96%);
+  --lightthemeGray650Text: hsl(228, 12%, 44%);
+  --lightthemeGray950Text: hsl(230, 17%, 14%);
+  --fontfamily: "DM Sans", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--darkthemeGray950BG);
+  color: white;
+  font-family: var(--fontfamily);
+}
+
+main {
+}
+
+.header {
+  background-color: var(--darktheme);
+  color: white;
+}
+.header-top {
+  padding: 1rem;
+}
+.title {
+}
+
+.theme-switcher-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.theme-switcher-div p {
+  color: var(--darkthemeGray400Text);
+}
+
+.theme-switcher {
+  width: 3rem;
+  height: 1.2rem;
+  background: var(--darktheme);
+  border-radius: 1rem;
+  padding: 0.1rem;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+}
+.toggle {
+  width: 1rem;
+  height: 1rem;
+  background-color: black;
+  border-radius: 1rem;
+}
+
+.theme-switcher-active {
+  background-color: rgba(128, 128, 128, 0.758);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.greyLine {
+  background-color: rgba(167, 167, 167, 0.295);
+  height: 0.1rem;
+  width: 94%;
+  margin: 0 auto;
+}
+.total-followers {
+  color: var(--darkthemeGray400Text);
+}
+.dashboard {
+}
+.social-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  /* flex-direction: row; */
+  /* align-items: center;
+  justify-content: space-around; */
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--darkthemeNavy950CardBG);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.facebook {
+  border-top: 5px solid var(--blue600FB);
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--darkthemeGray400Text);
+}
+.username {
+}
+.count {
+  font-size: 4rem;
+  font-weight: bolder;
+  letter-spacing: 0.1rem;
+}
+.label {
+  color: var(--darkthemeGray400Text);
+  text-transform: uppercase;
+  letter-spacing: 0.5rem;
+  font-size: 0.7rem;
+  margin-top: -1rem;
+}
+
+.stat {
+  margin-top: 1rem;
+}
+
+.stat span {
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.positive {
+  color: var(--green500);
+}
+.twitter {
+  border-top: 5px solid var(--blue500Twitter);
+}
+.instagram {
+  border-top: 5px solid transparent;
+  border-image: var(--LinearGradient) 1;
+}
+.youtube {
+  border-top: 5px solid var(--red700Youtube);
+}
+.negative {
+  color: var(--red500);
+}
+.overview {
+}
+
+.overview-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.section-title {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.overview-card {
+  /* display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around; */
+  background-color: var(--darkthemeNavy950CardBG);
+  padding: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  border-radius: 0.5rem;
+}
+.overview-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.metric {
+}
+
+.overview-stats {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.overview-stats .count {
+  font-size: 2.5rem;
+}
+
+body.light-theme {
+  background-color: var(--lightthemeWhiteBG);
+  color: var(--lightthemeGray950Text);
+}
+
+body.light-theme .card,
+body.light-theme .overview-card {
+  background-color: var(--lightthemeNavy50CardBG);
+}
+
+body.light-theme .total-followers,
+body.light-theme .card-header,
+body.light-theme .label {
+  color: var(--lightthemeGray650Text);
+}
+
+body.light-theme .title {
+  color: black;
+}
+
+@media screen and (min-width: 75rem) {
+  main {
+    padding: 2rem;
+  }
+
+  .greyLine {
+    display: none;
+  }
+  .social-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.7rem;
+  }
+
+  .overview-div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.6rem;
+  }
+}
